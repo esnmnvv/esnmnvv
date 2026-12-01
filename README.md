@@ -9,11 +9,9 @@
 
 ## 👨‍💻 Обо мне
 
-- ☕ Пишу бэкенд на **Java 21 + Spring Boot**: REST API, Spring Security, JPA/Hibernate, PostgreSQL
+- ☕ Изучаю бэкенд на **Java 21 + Spring Boot**: REST API, Spring Security, JPA/Hibernate, PostgreSQL
 - ⚛️ Фронтенд делаю на **React**, поэтому могу собрать приложение целиком: от базы данных до интерфейса
-- 🧪 Покрываю код тестами: JUnit и Spring Boot Test на бэкенде, Playwright на фронтенде
 - 🤝 Работаю в команде через GitHub Flow: задачи в Issues, отдельные ветки, Pull Request и code review
-- 🌱 Сейчас углубляюсь в Java backend и ищу стажировку **Java Backend Developer**
 
 ## 🛠️ Стек
 
@@ -22,14 +20,11 @@
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 **Базы данных**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![H2](https://img.shields.io/badge/H2-1F5C99?style=for-the-badge&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
 
 **Frontend**
@@ -50,7 +45,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ## 🚀 Проекты
 
