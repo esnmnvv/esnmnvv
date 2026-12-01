@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35683014/README.md)
 <h1 align="center">Привет, я Канат 👋</h1>
 <h3 align="center">Java Backend / Fullstack разработчик · Spring Boot + React</h3>
 
